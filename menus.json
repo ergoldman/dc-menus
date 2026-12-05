@@ -2,7 +2,7 @@
   {
     "dc": "Segundo",
     "url": "https://housing.ucdavis.edu/dining/dining-commons/segundo/",
-    "scrapedAt": "2026-12-04T21:54:38.395055",
+    "scrapedAt": "2026-12-05T21:49:32.057005",
     "dishes": [
       {
         "dc": "Segundo",
@@ -3018,101 +3018,6 @@
       {
         "dc": "Segundo",
         "meal": "Lunch",
-        "zone": "Red Zone",
-        "name": "Emperor's Pork",
-        "description": "Locally Grown Jasmine Rice",
-        "dietary": [],
-        "allergens": [
-          "Alcohol",
-          "Soy",
-          "Wheat/Gluten"
-        ],
-        "calories": 566.48
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Lunch",
-        "zone": "Red Zone",
-        "name": "Locally Grown Jasmine Rice",
-        "description": "",
-        "dietary": [
-          "Vegan",
-          "Halal"
-        ],
-        "allergens": [
-          "No major allergens"
-        ],
-        "calories": 147.73
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Lunch",
-        "zone": "Red Zone",
-        "name": "Chipotle Black Bean Burger",
-        "description": "",
-        "dietary": [
-          "Vegan",
-          "Halal"
-        ],
-        "allergens": [
-          "Sesame",
-          "Soy",
-          "Soybean Oil",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": 578.96
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Lunch",
-        "zone": "Red Zone",
-        "name": "Cut Bok Choy",
-        "description": "",
-        "dietary": [
-          "Vegan",
-          "Halal"
-        ],
-        "allergens": [
-          "No major allergens"
-        ],
-        "calories": 13.15
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Lunch",
-        "zone": "Yellow Zone",
-        "name": "Chicken Artichoke Alfredo Pasta",
-        "description": "Penne pasta tossed with grilled chicken, artichoke, spinach, and our creamy house Alfredo sauce.",
-        "dietary": [],
-        "allergens": [
-          "Dairy",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": 472.98
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Lunch",
-        "zone": "Yellow Zone",
-        "name": "Garlic Breadsticks",
-        "description": "",
-        "dietary": [
-          "Vegetarian",
-          "Halal"
-        ],
-        "allergens": [
-          "Dairy",
-          "Sesame",
-          "Soybean Oil",
-          "Wheat/Gluten"
-        ],
-        "calories": 110.56
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Lunch",
         "zone": "Yellow Zone",
         "name": "Chicken Ranch Pizza",
         "description": "Topped with our house Ranch dressing, halal chicken, bell peppers, onions, and cheese",
@@ -3165,22 +3070,6 @@
       {
         "dc": "Segundo",
         "meal": "Lunch",
-        "zone": "Blue Zone",
-        "name": "Macaroni and \"Cheese\"",
-        "description": "Macaroni noodles in a creamy vegan cheese sauce",
-        "dietary": [
-          "Vegan"
-        ],
-        "allergens": [
-          "Alcohol",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": 442.05
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Lunch",
         "zone": "Green Zone",
         "name": "New England Clam Chowder",
         "description": "",
@@ -3213,7 +3102,7 @@
         "meal": "Dinner",
         "zone": "Red Zone",
         "name": "Beef Flautas Machaca",
-        "description": "",
+        "description": "Sour Cream (Contains Dairy) and Salsa",
         "dietary": [],
         "allergens": [
           "Soybean Oil",
@@ -3225,13 +3114,29 @@
         "dc": "Segundo",
         "meal": "Dinner",
         "zone": "Red Zone",
-        "name": "Portobello Cheesesteak Sandwich",
-        "description": "Tamari-marinated mushrooms sautéed with bell peppers, onions and Daiya mozzarella cheese, served in a bread roll.",
+        "name": "Mexican Rice",
+        "description": "",
         "dietary": [
-          "Vegan",
+          "Vegan"
+        ],
+        "allergens": [
+          "Vinegar"
+        ],
+        "calories": null
+      },
+      {
+        "dc": "Segundo",
+        "meal": "Dinner",
+        "zone": "Red Zone",
+        "name": "Portobello Cheesesteak Sandwich",
+        "description": "Tamari-marinated mushrooms sautéed with bell peppers, onions and Daiya mozzarella cheese, served on brioche bun.",
+        "dietary": [
+          "Vegetarian",
           "Halal"
         ],
         "allergens": [
+          "Dairy",
+          "Egg",
           "Soy",
           "Soybean Oil",
           "Wheat/Gluten"
@@ -3241,59 +3146,8 @@
       {
         "dc": "Segundo",
         "meal": "Dinner",
-        "zone": "Yellow Zone",
-        "name": "Salmon with Seasoned Quinoa and Blood Orange Salad",
-        "description": "Seared salmon served with a refreshing fennel & orange salad and a mound of fragrant quinoa.",
-        "dietary": [],
-        "allergens": [
-          "Alcohol",
-          "Fish",
-          "Vinegar"
-        ],
-        "calories": 475.09
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Dinner",
-        "zone": "Yellow Zone",
-        "name": "Chicken Ranch Pizza",
-        "description": "Topped with our house Ranch dressing, halal chicken, bell peppers, onions, and cheese",
-        "dietary": [
-          "Halal"
-        ],
-        "allergens": [
-          "Dairy",
-          "Egg",
-          "Soy",
-          "Soybean Oil",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": 235.4
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Dinner",
-        "zone": "Yellow Zone",
-        "name": "Margherita Pizza",
-        "description": "Topped with house made sauce, mozzarella cheese and fresh basil",
-        "dietary": [
-          "Vegetarian",
-          "Halal"
-        ],
-        "allergens": [
-          "Dairy",
-          "Soybean Oil",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": 189.84
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Dinner",
         "zone": "Blue Zone",
-        "name": "Pork Bulgogi from Korea Town",
+        "name": "Pork Bulgogi with Sticky Rice",
         "description": "Pork Bulgogi Bowl with mushrooms, peppers, onion, rice, and Romaine Salad.",
         "dietary": [],
         "allergens": [
@@ -3328,32 +3182,17 @@
         "dc": "Segundo",
         "meal": "Dinner",
         "zone": "Green Zone",
-        "name": "Traditional Hummus",
+        "name": "Picnic Potato Salad",
         "description": "",
         "dietary": [
-          "Vegan",
+          "Vegetarian",
           "Halal"
         ],
         "allergens": [
-          "Sesame"
-        ],
-        "calories": 249.99
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Dinner",
-        "zone": "Green Zone",
-        "name": "Thai Lemongrass Pasta Salad",
-        "description": "",
-        "dietary": [
-          "Vegan",
-          "Halal"
-        ],
-        "allergens": [
+          "Egg",
           "Soy",
           "Soybean Oil",
-          "Vinegar",
-          "Wheat/Gluten"
+          "Vinegar"
         ],
         "calories": 143.0
       },
@@ -3427,46 +3266,56 @@
       },
       {
         "dc": "Segundo",
-        "meal": "Dinner",
-        "zone": "Pink Zone",
-        "name": "Triple Chocolate Cookie",
-        "description": "",
-        "dietary": [
-          "Vegetarian"
-        ],
-        "allergens": [
-          "Alcohol",
-          "Dairy",
-          "Egg",
-          "Wheat/Gluten"
-        ],
-        "calories": 233.03
-      },
-      {
-        "dc": "Segundo",
         "meal": "Breakfast",
         "zone": "Red Zone",
-        "name": "Biscuits and Pork Sausage Gravy",
-        "description": "Fluffy buttermilk biscuit topped with our house made country gravy and fresh parsley",
-        "dietary": [],
+        "name": "2pm Grass-Fed Cheeseburger",
+        "description": "Grass-fed beef patty, grilled and served on a sesame bun with melted American cheese.",
+        "dietary": [
+          "Halal"
+        ],
         "allergens": [
           "Dairy",
+          "Sesame",
+          "Soy Lecithin",
           "Soybean Oil",
           "Wheat/Gluten"
         ],
-        "calories": 283.9
+        "calories": 487.81
       },
       {
         "dc": "Segundo",
         "meal": "Breakfast",
         "zone": "Red Zone",
-        "name": "Bacon",
-        "description": "Freshly-baked crispy bacon.",
-        "dietary": [],
-        "allergens": [
-          "No major allergens"
+        "name": "2pm Malibu Burger",
+        "description": "",
+        "dietary": [
+          "Vegan",
+          "Halal"
         ],
-        "calories": 283.94
+        "allergens": [
+          "Sesame",
+          "Soy",
+          "Soybean Oil",
+          "Vinegar",
+          "Wheat/Gluten"
+        ],
+        "calories": 456.46
+      },
+      {
+        "dc": "Segundo",
+        "meal": "Breakfast",
+        "zone": "Red Zone",
+        "name": "2pm Curly Fries",
+        "description": "Crispy deep-fried seasoned curly cut potato fries.",
+        "dietary": [
+          "Vegan",
+          "Halal"
+        ],
+        "allergens": [
+          "Soybean Oil",
+          "Wheat/Gluten"
+        ],
+        "calories": 313.17
       },
       {
         "dc": "Segundo",
@@ -3673,6 +3522,37 @@
         "dc": "Segundo",
         "meal": "Lunch",
         "zone": "Yellow Zone",
+        "name": "Scrambled Tofu",
+        "description": "Scrambled Locally made Organic Hodo Tofu cooked with onions, bell peppers and soy sauce.",
+        "dietary": [
+          "Vegan",
+          "Halal"
+        ],
+        "allergens": [
+          "Soy",
+          "Wheat/Gluten"
+        ],
+        "calories": 130.84
+      },
+      {
+        "dc": "Segundo",
+        "meal": "Lunch",
+        "zone": "Yellow Zone",
+        "name": "Diced Hash Browns",
+        "description": "Crispy hash brown potatoes.",
+        "dietary": [
+          "Vegan",
+          "Halal"
+        ],
+        "allergens": [
+          "Soybean Oil"
+        ],
+        "calories": 259.58
+      },
+      {
+        "dc": "Segundo",
+        "meal": "Lunch",
+        "zone": "Yellow Zone",
         "name": "Omelette",
         "description": "Eggs with Assorted Meats, Assorted Vegetables, Cheese, Salsas, and Vegan Options.",
         "dietary": [],
@@ -3845,59 +3725,6 @@
       {
         "dc": "Segundo",
         "meal": "Dinner",
-        "zone": "Yellow Zone",
-        "name": "Mushroom and Olive Pizza",
-        "description": "Pizza topped with mushrooms, olives, garlic, and fresh basil",
-        "dietary": [
-          "Vegetarian",
-          "Halal"
-        ],
-        "allergens": [
-          "Dairy",
-          "Soybean Oil",
-          "Wheat/Gluten"
-        ],
-        "calories": 218.92
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Dinner",
-        "zone": "Green Zone",
-        "name": "Picnic Potato Salad",
-        "description": "",
-        "dietary": [
-          "Vegetarian",
-          "Halal"
-        ],
-        "allergens": [
-          "Egg",
-          "Soy",
-          "Soybean Oil",
-          "Vinegar"
-        ],
-        "calories": 143.0
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Dinner",
-        "zone": "Green Zone",
-        "name": "Mediterranean Pesto Pasta Salad",
-        "description": "",
-        "dietary": [
-          "Vegetarian",
-          "Halal"
-        ],
-        "allergens": [
-          "Dairy",
-          "Soy",
-          "Soybean Oil",
-          "Wheat/Gluten"
-        ],
-        "calories": 186.0
-      },
-      {
-        "dc": "Segundo",
-        "meal": "Dinner",
         "zone": "Green Zone",
         "name": "Chicken Tikka Masala Soup",
         "description": "",
@@ -3981,7 +3808,7 @@
   {
     "dc": "Tercero",
     "url": "https://housing.ucdavis.edu/dining/dining-commons/tercero/",
-    "scrapedAt": "2026-12-04T21:54:43.319023",
+    "scrapedAt": "2026-12-05T21:49:37.658235",
     "dishes": [
       {
         "dc": "Tercero",
@@ -7435,55 +7262,6 @@
       {
         "dc": "Tercero",
         "meal": "Lunch",
-        "zone": "Yellow Zone",
-        "name": "Baharat Chicken, Malfouf, and Smoked Eggplant",
-        "description": "",
-        "dietary": [
-          "Halal"
-        ],
-        "allergens": [
-          "No major allergens"
-        ],
-        "calories": 821.37
-      },
-      {
-        "dc": "Tercero",
-        "meal": "Lunch",
-        "zone": "Yellow Zone",
-        "name": "Combo Pizza || Pepperoni Pizza",
-        "description": "",
-        "dietary": [],
-        "allergens": [
-          "Alcohol",
-          "Dairy",
-          "Soy",
-          "Wheat/Gluten"
-        ],
-        "calories": null
-      },
-      {
-        "dc": "Tercero",
-        "meal": "Lunch",
-        "zone": "Yellow Zone",
-        "name": "California Veggie Pizza || Cheese Pizza",
-        "description": "",
-        "dietary": [
-          "Vegetarian",
-          "Halal"
-        ],
-        "allergens": [
-          "Dairy",
-          "Egg",
-          "Soy",
-          "Soybean Oil",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": null
-      },
-      {
-        "dc": "Tercero",
-        "meal": "Lunch",
         "zone": "Blue Zone",
         "name": "Chicken Fajitas",
         "description": "Fajita-spiced Halal chicken, marinated and grilled with peppers and onions on flour tortillas.",
@@ -7525,22 +7303,6 @@
           "No major allergens"
         ],
         "calories": 175.48
-      },
-      {
-        "dc": "Tercero",
-        "meal": "Lunch",
-        "zone": "Blue Zone",
-        "name": "Veggie Fajitas",
-        "description": "",
-        "dietary": [
-          "Vegan",
-          "Halal"
-        ],
-        "allergens": [
-          "Soybean Oil",
-          "Wheat/Gluten"
-        ],
-        "calories": 382.5
       },
       {
         "dc": "Tercero",
@@ -7611,7 +7373,7 @@
         "meal": "Dinner",
         "zone": "Red Zone",
         "name": "Chicago Style Miller's Locally-Made Hot Dog",
-        "description": "More than just a hot dog; the perfect blend of toppings creates a memorizing taste sensation to satisfy all taste buds.",
+        "description": "",
         "dietary": [
           "Halal"
         ],
@@ -7672,6 +7434,21 @@
         "dc": "Tercero",
         "meal": "Dinner",
         "zone": "Blue Zone",
+        "name": "Arroz Mexicano",
+        "description": "Long grain rice prepared with Onion, Celery, Peppers, Achiote, Carrots, Corn, and Tomato.",
+        "dietary": [
+          "Vegan",
+          "Halal"
+        ],
+        "allergens": [
+          "Vinegar"
+        ],
+        "calories": 148.55
+      },
+      {
+        "dc": "Tercero",
+        "meal": "Dinner",
+        "zone": "Blue Zone",
         "name": "Ma-Po Tofu",
         "description": "A spicy Szechuan style Tofu with exotic Szechuan Peppercorns for an intense mouthfeel. Uses locally made Organic Hodo Tofu.",
         "dietary": [
@@ -7689,19 +7466,19 @@
         "dc": "Tercero",
         "meal": "Dinner",
         "zone": "Green Zone",
-        "name": "Thai Lemongrass Pasta Salad",
+        "name": "Lemon Linguine Pasta Salad",
         "description": "",
         "dietary": [
-          "Vegan",
+          "Vegetarian",
           "Halal"
         ],
         "allergens": [
+          "Dairy",
           "Soy",
           "Soybean Oil",
-          "Vinegar",
           "Wheat/Gluten"
         ],
-        "calories": 143.0
+        "calories": 100.0
       },
       {
         "dc": "Tercero",
@@ -7793,7 +7570,7 @@
   {
     "dc": "Cuarto",
     "url": "https://housing.ucdavis.edu/dining/dining-commons/cuarto/",
-    "scrapedAt": "2026-12-04T21:54:48.150226",
+    "scrapedAt": "2026-12-05T21:49:43.174532",
     "dishes": [
       {
         "dc": "Cuarto",
@@ -10349,42 +10126,6 @@
           "Wheat/Gluten"
         ],
         "calories": 331.12
-      },
-      {
-        "dc": "Cuarto",
-        "meal": "Lunch",
-        "zone": "Red Zone",
-        "name": "Grass-Fed Cowboy Burger",
-        "description": "Charbroiled grass-fed beef patty topped with Jack cheese, fried onion, bacon, and our ancho-honey sauce. Served on a warm bun.",
-        "dietary": [],
-        "allergens": [
-          "Dairy",
-          "Egg",
-          "Sesame",
-          "Soybean Oil",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": 1045.43
-      },
-      {
-        "dc": "Cuarto",
-        "meal": "Lunch",
-        "zone": "Red Zone",
-        "name": "Impossible Buffalo Burger",
-        "description": "",
-        "dietary": [
-          "Vegan",
-          "Halal"
-        ],
-        "allergens": [
-          "Sesame",
-          "Soy",
-          "Soybean Oil",
-          "Vinegar",
-          "Wheat/Gluten"
-        ],
-        "calories": 519.49
       },
       {
         "dc": "Cuarto",
