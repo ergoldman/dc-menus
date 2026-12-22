@@ -1,0 +1,20 @@
+[
+  {
+    "dc": "Segundo",
+    "url": "https://housing.ucdavis.edu/dining/dining-commons/segundo/",
+    "scrapedAt": "2026-12-22T20:18:22.949493",
+    "dishes": []
+  },
+  {
+    "dc": "Tercero",
+    "url": "https://housing.ucdavis.edu/dining/dining-commons/tercero/",
+    "scrapedAt": "2026-12-22T20:18:26.993921",
+    "dishes": []
+  },
+  {
+    "dc": "Cuarto",
+    "url": "https://housing.ucdavis.edu/dining/dining-commons/cuarto/",
+    "scrapedAt": "2026-12-22T20:18:30.984718",
+    "dishes": []
+  }
+]
