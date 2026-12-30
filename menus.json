@@ -2,7 +2,7 @@
   {
     "dc": "Segundo",
     "url": "https://housing.ucdavis.edu/dining/dining-commons/segundo/",
-    "scrapedAt": "2026-12-29T21:07:19.731187",
+    "scrapedAt": "2026-12-30T20:37:53.882349",
     "dishes": [
       {
         "dc": "Segundo",
@@ -339,13 +339,13 @@
   {
     "dc": "Tercero",
     "url": "https://housing.ucdavis.edu/dining/dining-commons/tercero/",
-    "scrapedAt": "2026-12-29T21:07:24.046212",
+    "scrapedAt": "2026-12-30T20:37:57.945030",
     "dishes": []
   },
   {
     "dc": "Cuarto",
     "url": "https://housing.ucdavis.edu/dining/dining-commons/cuarto/",
-    "scrapedAt": "2026-12-29T21:07:28.231366",
+    "scrapedAt": "2026-12-30T20:38:02.064287",
     "dishes": []
   }
 ]
